@@ -1,1 +1,91 @@
-Welcome to the arkki wiki!
+<p align="center"><img src="https://github.com/geezery/arkki/raw/main/docs/assets/hero.png" alt="Arkki: PDF for .NET, in pure managed C#" width="100%"></p>
+
+# Welcome to the Arkki wiki
+
+Arkki is a PDF library for .NET, written in C#. It creates documents with a
+paginating layout engine, opens and edits existing files, fills and creates
+forms, encrypts, and signs.
+
+- **Pure managed code.** No System.Drawing, no native binaries, no browser
+  engine. It runs the same on Windows, Linux and macOS.
+- **No dependencies** in the core package. Signing adds only Microsoft's
+  `System.Security.Cryptography.Pkcs`.
+- **Deterministic.** The same input gives the same bytes.
+- **Open source** under the Mozilla Public License 2.0.
+
+- **Free for everyone.** No paid edition, no revenue or seat limit, no license
+  key, and free to use in closed-source and commercial products.
+
+Arkki exists because we know of no other PDF library for .NET that does the
+whole job and is free without conditions: the complete ones are commercial, or
+free only under the AGPL or below a revenue limit, and what remains covers only
+a part of the job. Arkki is one library for all of it.
+
+Arkki is Finnish for a sheet of paper.
+
+## New in 1.2
+
+Reading received files in depth (search across lines, annotations, page
+labels, active content), signatures that lock fields and judge later changes,
+form fields in any language, tables with automatic columns, decimal alignment
+and groups, template themes and shared parts, and a report of why each page
+ended. See [[What's New in 1.2|Whats-New-in-1-2]].
+
+## Start here
+
+| | |
+|---|---|
+| [[Getting Started]] | Install the package and write your first PDF |
+| [[Concepts]] | The ideas behind the API: canvas and layout, coordinates, fonts, files, determinism, errors |
+| [[Cookbook]] | Whole documents to copy: an invoice, a letter, labels, a certificate, a form, a batch |
+| [[Migrating from PDFsharp]] | PDFsharp and MigraDoc classes, and what they are called here |
+
+## Creating documents
+
+| | |
+|---|---|
+| [[Layout]] | Text, lists, rows, columns and boxes that flow over pages; the canvas for exact positions |
+| [[Tables]] | Columns sized to content, numbers on the decimal comma, groups of rows, totals carried forward |
+| [[Templates]] | A layout stored as JSON and filled with data, with themes and shared parts for many tenants |
+| [[Fonts Images Barcodes]] | Fonts and fallbacks, pictures fitted and cropped, vector graphics, six barcodes |
+| [[Forms]] | Create, fill and flatten forms, in any language; fill a signed file |
+
+## Existing files
+
+| | |
+|---|---|
+| [[Reading]] | Text, search, annotations, page labels, destinations, boxes, attachments, bookmarks, active content |
+| [[Editing and Merging]] | Open a file, stamp it, move its pages, merge, bookmark, attach |
+| [[Encryption and Signing]] | AES-256, and PAdES signatures from B-B to B-LTA: visible, locking fields, verified with later changes judged |
+| [[Cookbook Existing Files]] | Recipes for received invoices, contracts to fill and sign, files to check |
+
+## Help and reference
+
+| | |
+|---|---|
+| [[Security Model]] | What Arkki treats as untrusted, every limit, and how to take files from the internet |
+| [[Diagnostics]] | Missing letters, page breaks explained, templates validated |
+| [[Troubleshooting]] | Exceptions and what they mean, threads, missing letters |
+| [[Performance]] | Numbers and habits for documents by the thousand |
+| [[FAQ]] | Licence, platforms, what is not included |
+| [[Glossary]] | PDF words explained |
+| [[API Reference]] | Every public type and member, generated from the code |
+
+Every code example marked as compiled is the text of a test that runs on every
+change, so the examples work with the version they describe.
+
+## The two packages
+
+| Package | Contents |
+|---|---|
+| `Arkki.Pdf` | Writer, layout engine, TrueType/OpenType fonts, PNG/JPEG images, barcodes, reader, merging, page operations, stamping, forms, links, bookmarks, attachments, encryption |
+| `Arkki.Pdf.Signing` | PAdES digital signatures from B-B to B-LTA, visible or invisible, with a local or an external key, and their verification with revocation checking |
+
+Both require .NET 10.
+
+## Elsewhere
+
+- [Homepage](https://geezery.github.io/arkki/)
+- [Source and README](https://github.com/geezery/arkki)
+- [Arkki.Pdf on NuGet](https://www.nuget.org/packages/Arkki.Pdf)
+- [Changelog](https://github.com/geezery/arkki/blob/main/CHANGELOG.md)
