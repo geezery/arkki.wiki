@@ -1,4 +1,3 @@
-# Forms
 
 Arkki reads, fills and creates PDF form fields (AcroForm): text fields, check
 boxes, radio buttons, combo boxes and list boxes. A filled field gets a new

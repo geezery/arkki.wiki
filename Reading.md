@@ -1,4 +1,3 @@
-# Reading a PDF
 
 `PdfReader` reads what a file holds: its pages, text, comments, form fields,
 bookmarks, attachments and named places. It changes nothing and runs nothing.

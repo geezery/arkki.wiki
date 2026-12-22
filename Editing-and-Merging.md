@@ -1,4 +1,3 @@
-# Editing and merging
 
 Arkki opens PDF files other programs made. Saving always writes a new file; the
 input is not changed.

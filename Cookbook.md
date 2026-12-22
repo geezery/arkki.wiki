@@ -1,4 +1,3 @@
-# Cookbook
 
 Whole documents, each made the way an application would make it. Copy one
 and change it. Every recipe here is compiled and run by the test suite, and

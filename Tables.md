@@ -1,4 +1,3 @@
-# Tables
 
 A `Table` is the workhorse of business documents: invoice lines, statements,
 price lists, reports. This page covers everything a table can do; [[Layout]]

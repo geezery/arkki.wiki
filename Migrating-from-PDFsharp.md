@@ -1,4 +1,3 @@
-# Migrating from PDFsharp and MigraDoc
 
 Arkki began as the replacement for PDFsharp and MigraDoc in a production
 application, when the last MIT-licensed release (6.2) became the last one

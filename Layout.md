@@ -1,4 +1,3 @@
-# Layout
 
 You describe a document as a tree of elements, and `FlowDocument` lays the tree
 out over as many pages as it needs. Sizes are in points (1/72 inch);

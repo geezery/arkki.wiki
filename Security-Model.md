@@ -1,4 +1,3 @@
-# Security model
 
 What Arkki trusts, what it does not, every limit it has, and what a signature does and
 does not prove. How to report a problem is in

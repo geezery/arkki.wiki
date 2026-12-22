@@ -1,4 +1,3 @@
-# Encryption and signing
 
 ## Encrypt a document
 

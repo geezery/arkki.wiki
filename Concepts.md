@@ -1,4 +1,3 @@
-# Concepts
 
 The ideas behind the API, in one place. Read this once and the rest of the
 wiki reads faster.

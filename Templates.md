@@ -1,4 +1,3 @@
-# Templates
 
 A template is a document layout stored as JSON: the page set-up and the same
 tree of elements that [[Layout]] builds in code, with placeholders where the

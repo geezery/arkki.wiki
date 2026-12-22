@@ -1,4 +1,3 @@
-# FAQ
 
 **What is Arkki?**
 A PDF library for .NET in pure managed C#: it creates documents with a

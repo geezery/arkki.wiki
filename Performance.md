@@ -1,4 +1,3 @@
-# Performance
 
 Arkki is built to make documents by the thousand on ordinary servers. This
 page gives the numbers measured on the project's own test machine and the

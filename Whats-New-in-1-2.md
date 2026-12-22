@@ -1,4 +1,3 @@
-# What's new in 1.2
 
 Arkki 1.2, released as 1.2.2, is about the whole life of a document: reading what others send,
 signing in turns, writing any language into forms, laying out reports, and

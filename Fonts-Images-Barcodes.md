@@ -1,4 +1,3 @@
-# Fonts, images and barcodes
 
 ## Fonts
 

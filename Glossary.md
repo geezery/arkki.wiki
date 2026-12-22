@@ -1,4 +1,3 @@
-# Glossary
 
 The PDF words this wiki uses, explained for someone who has never read the
 specification (ISO 32000).

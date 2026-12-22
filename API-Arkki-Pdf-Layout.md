@@ -1,4 +1,3 @@
-# Arkki.Pdf.Layout
 
 Generated from the code; see [[API Reference]] for the other namespaces. `using Arkki.Pdf.Layout;`
 

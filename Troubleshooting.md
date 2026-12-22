@@ -1,4 +1,3 @@
-# Troubleshooting
 
 ## Exceptions and what they mean
 

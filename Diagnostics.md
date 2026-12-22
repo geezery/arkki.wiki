@@ -1,4 +1,3 @@
-# Diagnostics
 
 Documents made by the thousand fail in ways nobody sees until a customer
 calls: a name prints as empty boxes, a one-page invoice grows a second page,

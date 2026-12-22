@@ -1,4 +1,3 @@
-# Arkki.Pdf.Fonts
 
 Generated from the code; see [[API Reference]] for the other namespaces. `using Arkki.Pdf.Fonts;`
 

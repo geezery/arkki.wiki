@@ -1,4 +1,3 @@
-# API reference
 
 Every public type and member of `Arkki.Pdf` and `Arkki.Pdf.Signing`, with the documentation that ships in the packages. The pages are generated from the code (`dotnet run --project tests/Arkki.Tests -- --api-docs`) and a test keeps them in step with it, so nothing here can be out of date. For explanations and examples, start from the guides in the sidebar.
 

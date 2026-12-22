@@ -1,4 +1,3 @@
-# Cookbook: existing files
 
 Short recipes for PDF files you already have. Each is compiled and run by Arkki's tests.
 Files are byte arrays here: `File.ReadAllBytes(path)` reads one, and
